@@ -129,7 +129,7 @@ Toggle the available options or load a preset.
 | Parameter | Information |
 |:---|:---|
 | Anti-Cheat Compatibility | Verified |
-| Last Reported Test | 12.12 |
+| Last Reported Test | 16.12 |
 | Operating System | Windows |
 | Architecture | x64 |
 
